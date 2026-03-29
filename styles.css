@@ -65,4 +65,5 @@ input::placeholder {
     background: #ff0055;
     padding: 10px;
     border-radius: 5px;
+    font-size: 18px;
 }
